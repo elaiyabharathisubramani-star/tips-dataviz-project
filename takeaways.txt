@@ -1,0 +1,14 @@
+
+Takeaways
+---------
+1. Histogram: Most bills are between $10 and $25, with a long tail of
+   larger checks above $40 - the distribution is right-skewed.
+2. Box plot: Tips are similar across weekdays, but Saturday has the
+   widest spread and the highest outliers, suggesting bigger group
+   dinners on weekends.
+3. Scatter plot: There is a clear positive relationship - as the total
+   bill goes up, the tip goes up too. Dinner-time visits (orange) tend
+   to cluster at higher bill amounts than lunch visits.
+4. Heatmap: total_bill and tip are the most strongly correlated numeric
+   columns (~0.68). Party size also correlates with total_bill (~0.60),
+   which makes sense - larger groups order more food.
